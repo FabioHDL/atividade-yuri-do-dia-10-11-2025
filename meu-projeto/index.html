@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>App Firebase</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+    <section class="card" id="auth-card">
+        <div id="auth-forms">
+            <h3>Email / Senha</h3>
+            <label>Email<input id="email" type="email"></label>
+            <label>Senha<input id="password" type="password"></label>
+            <button id="signup">Criar conta</button>
+            <button id="signin">Entrar</button>
+
+            <hr>
+            <button id="google-signin">Entrar com Google</button>
+            <button id="signout" class="hidden">Sair</button>
+        </div>
+    </section>
+
+    <section class="card" id="firestore-card" style="display:none">
+        <h2>Firestore — Dados</h2>
+        <label>Campo <input id="item-input" placeholder="texto para salvar"></label>
+        <button id="add-item">Adicionar item</button>
+        <button id="fetch-items">Buscar itens</button>
+        <button id="listen-items">Ouvir updates</button>
+        <button id="stop-listen" class="hidden">Parar de ouvir</button>
+
+        <h3>Lista de itens</h3>
+        <div id="items-list"></div>
+    </section>
+
+    <script type="module" src="app.js"></script>
+   <script type="module">
+  console.log("JS carregou!");
+</script>
+
+</body>
+
+</html>
